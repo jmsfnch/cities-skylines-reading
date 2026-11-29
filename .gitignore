@@ -1,0 +1,11 @@
+# Local datasets, outputs and game artifacts
+/data/raw/
+/data/interim/
+/data/processed/
+/build/
+*.crp
+*.cslmap
+*.osm.pbf
+*.tif
+*.tiff
+__pycache__/
